@@ -4,10 +4,11 @@ from __future__ import annotations
 
 from importlib.metadata import PackageNotFoundError, version
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 PRODUCTS = {
     "dataregent": "Governed, read-only data access for AI agents, over MCP.",
+    "flowregent": "The AI workflow engine that learns from every run (Python 3.12+).",
 }
 
 

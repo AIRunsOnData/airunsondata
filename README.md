@@ -12,6 +12,7 @@ Installing `airunsondata` installs every product:
 | Product | Purpose |
 |---|---|
 | [DataRegent](https://github.com/AIRunsOnData/dataregent) | Governed, read-only data access for AI agents, over MCP. |
+| [FlowRegent](https://github.com/AIRunsOnData/flowregent) | The AI workflow engine that learns from every run. In development, Python 3.12+. |
 
 Each product can also be installed on its own, for example `pip install dataregent`.
 
