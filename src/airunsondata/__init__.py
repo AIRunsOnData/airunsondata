@@ -1,19 +1,21 @@
-"""The AI Runs on Data toolset. Installing this package installs every product."""
+"""The AI Runs on Data toolset. Installing this package installs every project."""
 
 from __future__ import annotations
 
 from importlib.metadata import PackageNotFoundError, version
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 PRODUCTS = {
     "dataregent": "Governed, read-only data access for AI agents, over MCP.",
     "flowregent": "The AI workflow engine that learns from every run (Python 3.12+).",
+    "reportregent": "Automated warehouse reporting with CI/CD built in (Python 3.12+).",
+    "testregent": "The testing suite that proves its own tests (Python 3.12+).",
 }
 
 
 def installed() -> dict[str, str | None]:
-    """Return each product with its installed version, or None if missing."""
+    """Return each project with its installed version, or None if missing."""
     out: dict[str, str | None] = {}
     for name in PRODUCTS:
         try:
