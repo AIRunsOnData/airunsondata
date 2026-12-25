@@ -4,14 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "airunsondata"
-version = "0.3.0"
+version = "0.4.0"
 description = "The AI Runs on Data toolset: open-source tools for AI and data engineering."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{ name = "Rakesh Chaudhary", email = "hello@airunsondata.com" }]
 requires-python = ">=3.10"
-keywords = ["ai-agents", "data-engineering", "mcp", "dataregent", "flowregent", "reportregent", "testregent"]
+keywords = ["ai-agents", "data-engineering", "mcp", "dataregent", "flowregent", "teamregent", "reportregent", "testregent"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
@@ -20,6 +20,7 @@ classifiers = [
 dependencies = [
     "dataregent>=0.1.0",
     "flowregent>=0.0.2; python_version >= '3.12'",
+    "teamregent>=0.0.1; python_version >= '3.12'",
     "reportregent>=0.0.2; python_version >= '3.12'",
     "testregent>=0.0.2; python_version >= '3.12'",
 ]
